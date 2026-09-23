@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2ebab6f2d65c50fe031adaa1",
+  "owner": "xrfqywhwctd",
+  "repo": "page-09de41189972fd4d2ade64eb",
+  "title": "FlyBit机场(FlyBit)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "09de41189972fd4d2ade64eb",
+      "a": "FlyBit机场(FlyBit)",
+      "b": "2027官方最新地址导航",
+      "entity": "FlyBit机场(FlyBit)",
+      "brand": "FlyBit机场(FlyBit)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6c5e8e0ae8315c54ffd119a4741a87f6650afd16f402ef912c35d7cf105c3e8c",
+      "content": {
+        "primary_entity": "FlyBit机场(FlyBit)",
+        "keyword1": "FlyBit机场(FlyBit)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按系统选择对应客户端，订阅配置一次后同步使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档导入订阅，即可开始使用。",
+          "AI_CLOSING_TITLE": "立即配置 FlyBit 订阅",
+          "AI_DESCRIPTION": "，围绕设备数量与月流量设计三档方案，从基础版到团队版逐步覆盖个人、多设备与小型团队场景。基础版提供每月 100GB 流量与 3 台设备，旗舰版提升至 300GB、5 台设备并加入 IPLC 专线游戏加速，团队版支持 20 台设备与 1000GB 流量。按年付可节省两个月费用，适合长期订阅用户。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与订阅周期三个角度快速判断适合自己的版本。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备、旗舰版 5 台、团队版 20 台，按同时在线设备数选择更直接。",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB 三档月流量覆盖轻度浏览、流媒体与团队共享需求。",
+          "AI_FEATURE_TEXT_3": "按年付仅需十个月价格，长期使用可选择年付节省整体支出。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TITLE_2": "按流量定方案",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_GUIDE_INTRO": "确定套餐、确认设备适配、按客户端文档导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "FlyBit机场提供多档海外加速套餐，覆盖个人设备与团队协作场景，按设备数量与月流量灵活选择，订阅后通过客户端导入配置即可使用。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅方案",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备与 1000GB 流量",
+          "AI_PLANS_INTRO": "三档套餐按设备数与月流量区分，可对比价格、流量与权益后选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数与月流量需求，在基础版、旗舰版、团队版之间选择。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端是否满足所选套餐的同时在线数量要求。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅信息，完成配置后开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对设备适配",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "FlyBit 套餐配置向导",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与套餐选择。",
+          "AI_FAQ_QUESTION_1": "FlyBit机场三档套餐主要差别在哪里？",
+          "AI_FAQ_ANSWER_1": "差别集中在月流量、同时在线设备数与节点类型。基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，并含 IPLC 专线游戏加速优化；团队版每月 1000GB、20 台设备，提供 VIP 高带宽节点与定制路由。",
+          "AI_FAQ_QUESTION_2": "如何判断自己适合哪档套餐？",
+          "AI_FAQ_ANSWER_2": "先统计常用设备数量和每月流量消耗。三台以内、流量需求较低选基础版；有游戏加速或多设备流媒体需求选旗舰版；设备多、流量消耗大或需要定制路由选团队版。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟和稳定性有要求的在线游戏、实时协作等场景，同时支持全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_4": "团队版支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_4": "团队版支持 20 台设备同时在线，每月提供 1000GB 极速流量，并包含 VIP 专属高带宽节点与企业定制路由，适合小型团队统一使用。",
+          "AI_FAQ_QUESTION_5": "订阅如何导入到客户端？",
+          "AI_FAQ_ANSWER_5": "在手机或电脑上安装适合当前系统的客户端，打开客户端后依照对应文档导入订阅链接，再选择节点即可使用。不同客户端的导入方式略有差异，以客户端文档说明为准。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dechinpv.com",
+    "host": "dechinpv.com"
+  },
+  "file_hashes": {
+    "index.html": "5a9b7f1f7f65c24e84c759f62b66ece2b761c926cf562c89299de560a2f9741a",
+    "sitemap.xml": "ac1bf5332c4127ce1a4a3222e137290042cf4e1cf1419bd79c7dc953b34afd37",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "41115b8afb261adf7148fdc89ebdb651aca73175a9e3948d75c9c88fc470bb5a",
+    "robots.txt": "468369cd8708c6c1379fed64e5886149812523d097d82724c6479567ed3d03cf",
+    "44e92351b58d83fb3158480699540092.txt": "6e82c1342f80b03b55fadef177ba08c75fe8d9977341d7bba805da4a139a94f2"
+  },
+  "revision": "571c324907f915d84fe12464103e0ff17ed93dc39aea1891fefe3b8ed3251827"
+}

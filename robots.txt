@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dechinpv.com/sitemap.xml
